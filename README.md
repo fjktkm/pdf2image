@@ -1,4 +1,4 @@
-# pdf2image
+# PDF Preview
 
 これは PDF ファイルを画像に変換する Discord Bot です．
 Discord で PDF ファイルがプレビューできたら便利なのになー．

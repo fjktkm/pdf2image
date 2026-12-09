@@ -16,7 +16,7 @@ RUN npm run build
 
 FROM node:26-slim AS production
 
-LABEL org.opencontainers.image.source="https://github.com/fjktkm/pdf2image" \
+LABEL org.opencontainers.image.source="https://github.com/fjktkm/discord-pdf-preview" \
       org.opencontainers.image.description="Discord bot that converts PDF attachments to images" \
       org.opencontainers.image.licenses="MIT"
 
